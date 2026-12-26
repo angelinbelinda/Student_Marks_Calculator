@@ -31,3 +31,6 @@ Total       : 412 / 500
 Percentage  : 82.40%
 Grade       : A
 ```
+## Output Screenshot
+
+![Student Marks Calculator Output](output.png)
